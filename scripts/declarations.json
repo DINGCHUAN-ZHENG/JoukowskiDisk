@@ -1,0 +1,33 @@
+{
+  "name": "JoukowskiDisk",
+  "version": "4.36.0",
+  "commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "modules": [
+    "JoukowskiDisk",
+    "JoukowskiDisk.Coordinates",
+    "JoukowskiDisk.Fibers"
+  ],
+  "core": [
+    "projectiveDen_pos",
+    "proj_north",
+    "chart_sphere",
+    "jouk_chart",
+    "jouk_eq",
+    "jouk_surjective",
+    "north_height",
+    "sphere_readback",
+    "south_separates",
+    "joukSphere_continuous",
+    "joukSphere_surjective",
+    "joukSphere_north",
+    "joukSphere_fibers",
+    "disk_quotient",
+    "induced_bijective",
+    "on_sphere",
+    "toSphere",
+    "quotientSphere",
+    "quotientSphere_mk",
+    "interior_unique"
+  ],
+  "mutate": "disk_quotient"
+}
